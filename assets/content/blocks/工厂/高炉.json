@@ -1,0 +1,131 @@
+{
+    "type": "MultiCrafter"
+	"name": "高炉",
+	"hasLiquids": true,
+	"liquidCapacity": 20,
+	"hasItems": true,
+	"itemCapacity": 50,
+	"health": 800,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			{
+				"type": "drawRegion",
+				"suffix": "-bottom"
+			},
+			"DrawDefault",
+			{
+				"type": "DrawFlame",
+				"flameRadius": 0,
+				"flameRadiusIn": 0,
+				"flameRadiusMag": 0,
+				"flameRadiusInMag": 0
+			}
+		]
+	},
+	"jsonRecipes": [
+		{
+			"name": "smelt-glass",
+			"localizedName": "玻璃冶炼",
+			"craftTime": 60,
+			"alwaysUnlocked": true,
+			"craftEffect": "smeltsmoke",
+			"input": {
+				"items": [
+					{ "item": "sand", "amount": 2 }
+				],
+				"liquids": [
+					{ "liquid": "water", "amount": 0.2 }
+				],
+				"power": 0.5
+			},
+			"output": {
+				"items": [
+					{ "item": "玻璃", "amount": 1 }
+				]
+			}
+		},
+		{
+			"name": "smelt-steel",
+			"localizedName": "钢冶炼",
+			"craftTime": 240,
+			"alwaysUnlocked": true,
+			"craftEffect": "smeltsmoke",
+			"input": {
+				"items": [
+					{ "item": "石英", "amount": 2 },
+					{ "item": "铁", "amount": 3 }
+				],
+				"power": 1
+			},
+			"output": {
+				"items": [
+					{ "item": "钢", "amount": 2 }
+				]
+			}
+		},
+		{
+			"name": "smelt-silicon",
+			"localizedName": "硅冶炼",
+			"craftTime": 240,
+			"alwaysUnlocked": true,
+			"craftEffect": "smeltsmoke",
+			"input": {
+				"items": [
+					{ "item": "sand", "amount": 2 },
+					{ "item": "石英", "amount": 4 }
+				],
+				"power": 2
+			},
+			"output": {
+				"items": [
+					{ "item": "silicon", "amount": 8 }
+				]
+			}
+		},
+		{
+			"name": "smelt-silicon-steel",
+			"localizedName": "硅钢冶炼",
+			"craftTime": 360,
+			"alwaysUnlocked": true,
+			"craftEffect": "smeltsmoke",
+			"input": {
+				"items": [
+					{ "item": "silicon", "amount": 2 },
+					{ "item": "钢", "amount": 4 }
+				],
+				"power": 3
+			},
+			"output": {
+				"items": [
+					{ "item": "硅钢", "amount": 2 }
+				]
+			}
+		},
+		{
+			"name": "smelt-xuansteel",
+			"localizedName": "玄钢冶炼",
+			"craftTime": 480,
+			"alwaysUnlocked": true,
+			"craftEffect": "smeltsmoke",
+			"input": {
+				"items": [
+					{ "item": "铁", "amount": 5 },
+					{ "item": "石英", "amount": 4 },
+					{ "item": "钢", "amount": 2 }
+				],
+				"power": 3
+			},
+			"output": {
+				"items": [
+					{ "item": "玄钢", "amount": 6 }
+				]
+			}
+		}
+	],
+	"buildVisibility": "sandboxOnly",
+	"description": "总之这个研究出来你也放不了还得是老老实实的用多方块",
+	"size": 4,
+	"category": "crafting",
+	"research": "高炉核心"
+}

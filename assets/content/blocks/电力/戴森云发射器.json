@@ -1,0 +1,18 @@
+{
+   // "type": "ForceProjector",
+    "name": "戴森云发射器",
+    "description": "接近无尽能源",
+  	"health": 1000,
+	"size": 3,
+	/*"requirements": [
+        "copper/10"
+    ],*/
+    "requirements": [
+        "铁/10",
+        "硅钢/30",
+        "玄钢/60"
+        "铬/50",
+    ],
+    "research": "石英传送带",
+    "category": "effect"
+}

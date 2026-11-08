@@ -1,0 +1,55 @@
+{
+  "type": "MultiCrafter",
+  "name": "炼油厂",
+  "description": "异",
+  "itemCapacity": 50,
+  "health": 1500,
+  "size": 3,
+  "hasPower": true,
+  "hasItems": true,
+  "hasLiquids": true,
+  "liquidCapacity": 50,
+  "jsonRecipes": [
+    {
+      "name": "make-light-oil",
+      "localizedName": "轻油提炼",
+      "craftTime": 60,
+      "input": {
+        "liquids": [
+          { "liquid": "oil", "amount": 0.2 },
+          { "liquid": "water", "amount": 0.1 }
+        ],
+        "power": 0.8
+      },
+      "output": {
+        "liquids": [
+          { "liquid": "玄钢重工-轻油", "amount": 0.1 }
+        ]
+      }
+    },
+    {
+      "name": "make-petroleum-gas",
+      "localizedName": "石油气提炼",
+      "craftTime": 60,
+      "input": {
+        "liquids": [
+          { "liquid": "oil", "amount": 0.2 },
+          { "liquid": "water", "amount": 0.1 }
+        ],
+        "power": 0.8
+      },
+      "output": {
+        "liquids": [
+          { "liquid": "玄钢重工-石油气", "amount": 0.1 }
+        ]
+      }
+    }
+  ],
+  "research": "钢熔炼炉",
+  "requirements": [
+    { "item": "石英", "amount": 10 },
+    { "item": "铁", "amount": 30 },
+    { "item": "钢", "amount": 50 }
+  ],
+  "category": "crafting"
+}

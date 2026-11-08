@@ -1,0 +1,13 @@
+{
+    "noLighting": false,
+    "addStartingItems": false,
+    "overrideLaunchDefaults": true,
+    "alwaysUnlocked": false,
+    "localizedName": "融石要塞",
+    "description": "难度极高",
+    "planet": "凯利斯",
+    "sector": 3,
+    "captureWave": 20,
+    "difficulty": 2,
+    "research": "前沿阵地",
+    }

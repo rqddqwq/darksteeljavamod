@@ -1,0 +1,12 @@
+{
+    "type": "wall"
+	"name": "电脑控制主机",
+	"description": "工厂的组成部分，用于对工厂进行控制",
+	"health": 1100,
+	"size": 1,
+	"requirements": [
+	    {"item":"塑料","amount":20}
+	],
+	"category": "defense",
+	"research": "堆芯"
+}

@@ -1,0 +1,10 @@
+{
+    "name": "裁决",
+    "color": "FFD37FFF",
+    "damage": 10,
+    "speedMultiplier": 0.8,
+    "healthMultiplier": 0.9,
+    "damageMultiplier": 1.5,
+    "effect": "melting",
+    "effectChance": 0.1
+}

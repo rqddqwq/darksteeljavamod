@@ -1,0 +1,19 @@
+{
+    "type": "LiquidBridge",
+	"name": "耐酸导管桥",
+	"range": 10,
+	"liquidCapacity": 20,
+	"description": "跨越地形传输液体",
+	"health": 200,
+	"liquidCapacity": 15,
+    "researchCost": [
+    "玻璃/20"
+    "硅钢/15"
+    ]
+	"requirements": [
+		"玻璃/12"
+		"硅钢/15"
+	],
+	"category": "liquid",
+	"research":"耐酸路由器"
+}

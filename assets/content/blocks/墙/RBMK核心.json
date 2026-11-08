@@ -1,0 +1,23 @@
+{
+	"name": "RBMK核心",
+	"description": "RBMK的核心",
+	"health":1000,
+	"size":1,
+	"hasPower": true,
+	"consumes": {},
+    "drawer": {
+        "type": "DrawMulti",
+        "drawers": [
+            {
+                "type": "DrawRegion",
+                "suffix": "-bottom"
+            },
+            "DrawDefault",
+        ]
+    },
+	"requirements": [
+		"塑料/100"
+	],
+	"category": "defense",
+	"research": "RBMK"
+}

@@ -1,0 +1,13 @@
+{
+    "noLighting": false,
+    "addStartingItems": false,
+    "overrideLaunchDefaults": true,
+    "alwaysUnlocked": true, 
+    "localizedName": "1",
+    "description": "1",
+    "planet": "凯利斯",
+    "sector": 31,
+    "showHidden": false,
+    "captureWave": 20,
+    "difficulty": 0
+}

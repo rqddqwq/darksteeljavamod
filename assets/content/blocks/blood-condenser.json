@@ -1,0 +1,35 @@
+{
+  "type": "ThermalGenerator",
+  "name": "血液冷凝器",
+  "description": "把血雾冷凝成血液",
+  "category": "production",
+  "requirements": ["玄钢/60"],
+  "buildVisibility": "shown",
+  "alwaysUnlocked": true,
+  "size": 3,
+  "attribute": "crimson",
+  "displayEfficiencyScale": 0.11111111,
+  "minEfficiency": 8.9999,
+  "displayEfficiency": false,
+  "generateEffect": "turbinegenerate",
+  "effectChance": 0.04,
+  "ambientSound": "loopHum",
+  "ambientSoundVolume": 0.06,
+  "hasLiquids": true,
+  "outputLiquid": "blood/0.009259259",
+  "liquidCapacity": 20,
+  "fogRadius": 3,
+  "fullOverride": "turbine-condenser-full",
+  "drawer": [
+    {
+      "type": "DrawRegion",
+      "name": "turbine-condenser"
+    },
+    {
+      "type": "DrawRegion",
+      "name": "turbine-condenser-rotator",
+      "spinSprite": true,
+      "rotateSpeed": 5.4
+    }
+  ]
+}

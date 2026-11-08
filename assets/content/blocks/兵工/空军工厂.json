@@ -1,0 +1,34 @@
+{
+    "type": "unitFactory",
+    "name": "空军工厂",
+    "itemCapacity": 100,
+    "size": 3,
+    "consumes": {
+        "power": 2.1
+    },
+    "plans": [
+        {
+            "unit": "青浦",
+            "requirements": [
+                "钢/120",
+                "玄钢/100"
+                "电路板/5"
+            ],
+            "time": 600
+        }
+    ],
+    "research": {
+        "parent": "陆军工厂",
+    },
+    "requirements": [
+        "玄钢/50",
+        "硅钢/80"
+        "电路板/20"
+        ]
+    "researchCost": [ 
+        "玄钢/50",
+        "硅钢/80"
+        "电路板/20"
+        ]
+    "category": "units"
+}

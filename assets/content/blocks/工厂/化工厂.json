@@ -1,0 +1,122 @@
+{
+	"type": "MultiCrafter",
+	"name": "化工厂",
+	"description": "进行一些大型的制造",
+	"health": 360,
+	"size": 3,
+	"hasPower": true,
+	"hasItems": true,
+	"hasLiquids": true,
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			{
+				"type": "drawRegion",
+				"suffix": "-bottom"
+			},
+			"DrawDefault",
+			{
+				"type": "DrawFlame",
+				"flameRadius": 0,
+				"flameRadiusIn": 0,
+				"flameRadiusMag": 0,
+				"flameRadiusInMag": 0
+			}
+		]
+	},
+	"liquidCapacity": 480,
+	"itemCapacity": 50,
+	"ambientSound": "steam",
+	"ambientSoundVolume": 0.5,
+	"jsonRecipes": [
+		{
+			"name": "make-sulfur",
+			"localizedName": "硫磺提炼",
+			"craftTime": 60,
+			"craftEffect": "steam",
+			"input": {
+				"liquids": [
+					{ "liquid": "玄钢重工-石油气", "amount": 10 },
+					{ "liquid": "water", "amount": 0.2 }
+				],
+				"power": 1
+			},
+			"output": {
+				"items": [
+					{ "item": "玄钢重工-硫磺", "amount": 2 }
+				]
+			}
+		},
+		{
+			"name": "make-battery",
+			"localizedName": "电池组装",
+			"craftTime": 120,
+			"craftEffect": "steam",
+			"input": {
+				"items": [
+					{ "item": "玄钢重工-钢", "amount": 10 },
+					{ "item": "玄钢重工-铁", "amount": 20 }
+				],
+				"liquids": [
+					{ "liquid": "玄钢重工-硫酸", "amount": 10 }
+				],
+				"power": 1
+			},
+			"output": {
+				"items": [
+					{ "item": "玄钢重工-电池", "amount": 1 }
+				]
+			}
+		},
+		{
+			"name": "make-sulfuric-acid",
+			"localizedName": "硫酸合成",
+			"craftTime": 120,
+			"craftEffect": "steam",
+			"input": {
+				"items": [
+					{ "item": "玄钢重工-硫磺", "amount": 5 },
+					{ "item": "玄钢重工-铁", "amount": 20 }
+				],
+				"liquids": [
+					{ "liquid": "water", "amount": 0.6 }
+				],
+				"power": 1
+			},
+			"output": {
+				"liquids": [
+					{ "liquid": "玄钢重工-硫酸", "amount": 0.6 }
+				]
+			}
+		},
+		{
+			"name": "make-plastic",
+			"localizedName": "塑料合成",
+			"craftTime": 120,
+			"craftEffect": "steam",
+			"input": {
+				"items": [
+					{ "item": "玄钢重工-催化剂", "amount": 5 }
+				],
+				"liquids": [
+					{ "liquid": "玄钢重工-石油气", "amount": 0.6 }
+				],
+				"power": 1
+			},
+			"output": {
+				"items": [
+					{ "item": "玄钢重工-塑料", "amount": 5 }
+				]
+			}
+		}
+	],
+	"requirements": [
+		{ "item": "钢", "amount": 30 },
+		{ "item": "玻璃", "amount": 25 },
+		{ "item": "silicon", "amount": 30 },
+		{ "item": "硅钢", "amount": 10 },
+		{ "item": "铁", "amount": 60 }
+	],
+	"category": "crafting",
+	"research": "高炉核心"
+}

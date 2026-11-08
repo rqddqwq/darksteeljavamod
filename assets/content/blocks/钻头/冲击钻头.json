@@ -1,0 +1,32 @@
+{
+    "type": "BurstDrill",
+    "name": "冲击钻头",
+    "requirements": [
+        "石英/20"
+    ],
+    "researchCost": ["石英/50"],
+    "research": "玄钢核心",
+    "category": "production",
+    "drillTime": 960,
+    "size": 4,
+    "hasPower": true,
+    "tier": 2,
+    "drillEffect": {
+        "type": "MultiEffect",
+        "effects": [
+            "mineImpact",
+            "drillSteam"
+        ]
+    },
+    "shake": 4,
+    "fogRadius": 4,
+    "itemCapacity": 42,
+    "blockedItem": "thorium",
+    "drillMultipliers": {
+        "beryllium": 2
+    },
+    "liquidBoostIntensity": 1.75,
+    "consumes": {
+        "power": 2
+    }
+}

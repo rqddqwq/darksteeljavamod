@@ -1,0 +1,12 @@
+{
+    "type": "wall"
+	"name": "堆芯",
+	"description": "RBMK的核心部件",
+	"health":1200 ,
+	"size":1,
+	"requirements": [
+	{"item":"metaglass","amount":25}
+	],
+	"category": "defense",
+	"research": "RBMK"
+}

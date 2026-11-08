@@ -1,0 +1,15 @@
+{
+    "type":"LiquidRouter",
+    "name":"耐酸路由器",
+    "description": "一个方向输入，向三个方向分配液体",
+    "size":1,
+    "health": 100,
+    "liquidCapacity": 30,
+    "insulated":true,
+    "requirements": [
+    "玻璃/20"
+    "硅钢/15"
+	],
+	"category": "liquid",
+    "research":"耐酸导管"
+    }

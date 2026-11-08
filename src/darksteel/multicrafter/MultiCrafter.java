@@ -25,7 +25,5 @@ public final class MultiCrafter {
         ClassMap.classes.put("MultiCrafter", MultiCrafterBlock.class);
         ClassMap.classes.put("AttributeMultiCrafter", AttributeMultiCrafterBlock.class);
         ClassMap.classes.put("DrawRecipe", DrawRecipe.class);
-
-        Log.info("[darksteel] 多配方体系已加载 (darksteel.multicrafter)");
     }
 }

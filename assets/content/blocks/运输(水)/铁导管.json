@@ -1,0 +1,15 @@
+{
+    "type": "Conduit",
+    "name": "铁液体导管",
+    "description": "没有任何耐酸性",
+    "health": 110,
+    "liquidCapacity": 20,
+    "requirements": [
+        {
+            "item": "铁",
+            "amount": 3
+        }
+    ],
+    "category": "liquid",
+    "research": "泵"
+}

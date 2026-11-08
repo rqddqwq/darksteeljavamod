@@ -1,0 +1,13 @@
+{
+    "type": "Conduit",
+    "name": "耐酸导管",
+    "description": "终于可以运输硫酸了",
+    "health": 110,
+    "liquidCapacity": 20,
+    "requirements": [
+    "玻璃/20"
+    "硅钢/15"
+    ],
+    "category": "liquid",
+    "research": "铁导管"
+}

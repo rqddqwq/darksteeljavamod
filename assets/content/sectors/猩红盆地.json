@@ -1,0 +1,22 @@
+/*// 猩红盆地：凯利斯第 5 号区块，地图取自 assets/maps/猩红盆地.msav。
+// 该区块解锁后先显示「要塞再战!」，等血晶撞击过场（KailisImpact）落在本区块后，
+// 再由 KailisImpact.finish() 把名字改成「猩红盆地」。
+const 猩红盆地 = new SectorPreset("猩红盆地", 凯利斯, 5);
+猩红盆地.localizedName = "";
+猩红盆地.alwaysUnlocked = true;
+猩红盆地.difficulty = 3;
+*/
+
+{
+    "noLighting": false,
+    "addStartingItems": false,
+    "overrideLaunchDefaults": true,
+    "alwaysUnlocked": false,
+    "localizedName": "要塞再战!",
+    "description": "特效优美",
+    "planet": "凯利斯",
+    "sector": 5,
+    "captureWave": 20,
+    "difficulty": 2,
+    "research": "融石要塞",
+    }

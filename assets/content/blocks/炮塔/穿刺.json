@@ -1,0 +1,46 @@
+{
+    "type": "ItemTurret",
+    "name": "穿刺",
+    "category": "turret",
+    "size": 2,
+    "health": 220,
+    "reload": 35,
+    "shake": 4,
+    "range": 90,
+    "recoil": 5,
+  	"research": {
+		"parent": "镀锌"
+	},
+    "shootCone": 30,
+    "shootSound": "shootFuse",
+    "shootSoundVolume": 0.9,
+    "requirements": [
+        "铬/225",
+        "石英/225",
+        "silicon/100"
+    ],
+    "ammoTypes": {
+        "石英": {
+            "type": "ShrapnelBulletType",
+            "length": 60,
+            "damage": 66,
+            "ammoMultiplier": 3
+        },
+        "铬": {
+            "type": "ShrapnelBulletType",
+            "length": 100,
+            "damage": 105,
+            "ammoMultiplier": 5,
+            "toColor": "thoriumPink",
+            "shootEffect": "thoriumShoot",
+            "smokeEffect": "thoriumShoot"
+        }
+          "钢": {
+            "type": "ShrapnelBulletType",
+            "length": 90,
+            "damage": 95,
+            "ammoMultiplier": 4
+        }
+    },
+    "depositCooldown": 1.0
+}

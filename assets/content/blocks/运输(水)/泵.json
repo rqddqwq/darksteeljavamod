@@ -1,0 +1,23 @@
+{
+	"type":"Pump",
+	"name":"泵",
+	"description": "抽取液体",
+	"size":1,
+	"hasLiquids":true,
+	"health":20,
+	"pumpAmount":0.1,
+	"liquidCapacity":30,
+	"placeableLiquid":true,
+	"researchCost": [
+	"石英/20"
+	"铁/30"
+		],
+	"requirements": [
+	"石英/20"
+	"铁/30"
+		],
+	"category": "liquid",
+	"research": {
+		"parent": "玄钢核心"
+	}
+}
