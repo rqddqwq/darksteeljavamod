@@ -10,8 +10,10 @@ import mindustry.mod.Mod;
 import mindustry.mod.Mods;
 import darksteel.content.CrimsonTerrain;
 import darksteel.content.Centipede;
+import darksteel.content.DarksteelFaction;
 import darksteel.content.FleshPlanet;
 import darksteel.content.Liquid;
+import darksteel.content.SpaceStation;
 import darksteel.multicrafter.MultiCrafter;
 import darksteel.KailisImpact.KailisImpact;
 
@@ -30,6 +32,10 @@ public class Main extends Mod {
         CrimsonTerrain.load();
         // 蜈蚣（分段爬行单位）
         Centipede.load();
+        // 自定义阵营：玄钢远征军（一个独立的敌对 Team）
+        DarksteelFaction.load();
+        // 轨道空间站终端（创建/返回空间站的方块）
+        SpaceStation.load();
         // 血肉星球（围绕脚本星球「凯利斯」运行，必须放在它之后）
         FleshPlanet.load();
         // 血晶撞击凯利斯的过场（客户端渲染钩子，服务端会自动跳过）
