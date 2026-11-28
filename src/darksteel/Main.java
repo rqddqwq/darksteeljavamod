@@ -2,6 +2,7 @@ package darksteel;
 
 import arc.math.Angles;
 import arc.math.Mathf;
+import arc.struct.Seq;
 import arc.util.CommandHandler;
 import arc.util.Strings;
 import mindustry.Vars;
@@ -9,13 +10,15 @@ import mindustry.gen.Player;
 import mindustry.mod.Mod;
 import mindustry.mod.Mods;
 import darksteel.content.CrimsonTerrain;
-import darksteel.content.Centipede;
+import darksteel.content.Dunit;
 import darksteel.content.DarksteelFaction;
 import darksteel.content.FleshPlanet;
 import darksteel.content.Liquid;
-import darksteel.content.SpaceStation;
+import darksteel.content.ModMixGuard;
+//import darksteel.content.MrUnits;
 import darksteel.multicrafter.MultiCrafter;
 import darksteel.KailisImpact.KailisImpact;
+
 
 public class Main extends Mod {
 
@@ -30,16 +33,17 @@ public class Main extends Mod {
         Liquid.load();
         // 猩红系地形方块（墙 / 地板 / 喷口）
         CrimsonTerrain.load();
-        // 蜈蚣（分段爬行单位）
-        Centipede.load();
+        // 单位仓库（蜈蚣等自定义单位）
+        Dunit.load();
         // 自定义阵营：玄钢远征军（一个独立的敌对 Team）
         DarksteelFaction.load();
-        // 轨道空间站终端（创建/返回空间站的方块）
-        SpaceStation.load();
         // 血肉星球（围绕脚本星球「凯利斯」运行，必须放在它之后）
         FleshPlanet.load();
+     //   MrUnits.load();
         // 血晶撞击凯利斯的过场（客户端渲染钩子，服务端会自动跳过）
         KailisImpact.install();
+        // 防混模检测：检测到其他模组时隐藏主菜单入口（服务端自动跳过）
+        ModMixGuard.install();
     }
 
     @Override
@@ -57,7 +61,7 @@ public class Main extends Mod {
                             ? Mathf.clamp(Strings.parseInt(args[0]), 1, 20) : 1;
                     for (int i = 0; i < count; i++) {
                         float ang = i * 360f / count;
-                        Centipede.centipede.spawn(player.team(),
+                        Dunit.centipede.spawn(player.team(),
                                 player.x + Angles.trnsx(ang, 24f),
                                 player.y + Angles.trnsy(ang, 24f), ang);
                     }

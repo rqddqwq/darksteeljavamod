@@ -18,8 +18,17 @@ import mindustry.gen.Unit;
 import mindustry.type.UnitType;
 import mindustry.world.Tile;
 
-public final class Centipede {
+/**
+ * 玄钢重工 · 单位仓库。
+ * <p>
+ * 以后所有自定义单位都写在这个文件里，{@link #load()} 统一注册。
+ * 目前包含：蜈蚣（分段爬行单位）。
+ */
+public final class Dunit {
+
+   /** 蜈蚣（分段爬行单位）。 */
    public static UnitType centipede;
+
    public static final Effect bloodBurst = new Effect(90.0F, e -> {
       Draw.color(Liquid.blood.color);
       float f = e.fin();
@@ -39,11 +48,16 @@ public final class Centipede {
       Draw.reset();
    });
 
-   private Centipede() {
+   private Dunit() {
    }
 
+   /** 注册全部单位。应在 {@code loadContent()} 中调用。 */
    public static void load() {
-      centipede = new Centipede.CentipedeType("centipede") {
+      loadCentipede();
+   }
+
+   private static void loadCentipede() {
+      centipede = new CentipedeType("centipede") {
          {
             this.localizedName = "蜈蚣";
             this.constructor = CrawlUnit::create;
@@ -58,7 +72,7 @@ public final class Centipede {
             this.drawCell = false;
             this.crushDamage = 2.0F;
             this.targetAir = false;
-            this.abilities.add(new Centipede.BloodExplodeAbility());
+            this.abilities.add(new BloodExplodeAbility());
             this.aiController = HugAI::new;
             this.envDisabled = 0;
             this.clipSize = 320.0F;
@@ -76,7 +90,7 @@ public final class Centipede {
       public float spread = 2.0F;
 
       public void death(Unit unit) {
-         Centipede.bloodBurst.at(unit.x, unit.y, unit.rotation);
+         Dunit.bloodBurst.at(unit.x, unit.y, unit.rotation);
          int tx = unit.tileX();
          int ty = unit.tileY();
          int rad = Math.max((int)(unit.hitSize / 8.0F * this.spread), 1);
@@ -108,7 +122,7 @@ public final class Centipede {
    }
 
    public static class CentipedeType extends UnitType {
-      public float bodyScale = 0.82F;
+      public float bodyScale = 0.46F;
       public float trailStep = 2.0F;
       public int trailMax = 220;
       private final Color shell = Color.valueOf("4a1e22");
@@ -116,7 +130,7 @@ public final class Centipede {
       private final Color plate = Color.valueOf("7a3438");
       private final Color legs = Color.valueOf("b07a4a");
       private final Color eye = Color.valueOf("ffd35e");
-      private final LongMap<Centipede.Trail> trails = new LongMap();
+      private final LongMap<Trail> trails = new LongMap();
 
       public CentipedeType(String name) {
          super(name);
@@ -128,9 +142,9 @@ public final class Centipede {
          float segLen = this.hitSize * this.bodyScale;
          float bodyLen = segLen * (n - 1);
          float time = crawl.crawlTime();
-         Centipede.Trail trail = (Centipede.Trail)this.trails.get(unit.id);
+         Trail trail = (Trail)this.trails.get(unit.id);
          if (trail == null) {
-            trail = new Centipede.Trail(this.trailMax, this.trailStep, bodyLen, unit.x, unit.y, unit.rotation);
+            trail = new Trail(this.trailMax, this.trailStep, bodyLen, unit.x, unit.y, unit.rotation);
             this.trails.put(unit.id, trail);
          } else {
             trail.update(unit.x, unit.y, unit.rotation);
